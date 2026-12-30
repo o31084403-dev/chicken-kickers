@@ -15,6 +15,7 @@ const MENU_CATEGORIES = [
         name: 'كيكرز سبيشال سوبريم',
         en: 'Kickers Special Supreme',
         price: '165 ج.م',
+        sizes: { Single: '145 ج.م', Double: '165 ج.م', Triple: '195 ج.م' },
         tag: 'الأكثر مبيعاً',
         desc: 'صدر دجاج مقرمش عملاق، تركي مدخن، جبنة شيدر، أصابع موتزاريلا، خس، خيار مخلل وصوص كيكرز.',
         image: 'images/hero-sandwich.jpeg',
@@ -24,6 +25,7 @@ const MENU_CATEGORIES = [
         name: 'تشيزي موتزاريلا كيكرز',
         en: 'Cheesy Mozzarella Kickers',
         price: '155 ج.م',
+        sizes: { Single: '135 ج.م', Double: '155 ج.م', Triple: '185 ج.م' },
         tag: 'عشاق الجبنة',
         desc: 'دجاج كرسبي ذهبي مغطى بأصابع الموتزاريلا المقرمشة وتركي مدخن وصوص كريمي غني.',
         image: 'images/sandwich-special.jpeg',
@@ -33,6 +35,7 @@ const MENU_CATEGORIES = [
         name: 'كلاسيك كيكرز',
         en: 'Classic Kickers',
         price: '125 ج.م',
+        sizes: { Single: '105 ج.م', Double: '125 ج.م', Triple: '155 ج.م' },
         tag: 'كلاسيك',
         desc: 'تتبيلة تشيكن كيكرز الأصلية مع خس فريش، خيار مخلل ومايونيز كريمي في خبز طازج.',
         image: 'images/sandwich-classic.jpeg',
@@ -42,6 +45,7 @@ const MENU_CATEGORIES = [
         name: 'هاني مسترد',
         en: 'Honey Mustard',
         price: '135 ج.م',
+        sizes: { Single: '115 ج.م', Double: '135 ج.م', Triple: '165 ج.م' },
         tag: 'صوص خاص',
         desc: 'قطعة فراخ مقرمشة غرقانة في صوص الهاني مسترد الحلو مع الخس والمخلل.',
         image: 'images/sandwich-special.jpeg',
@@ -51,6 +55,7 @@ const MENU_CATEGORIES = [
         name: 'سموكي كيكرز',
         en: 'Smoky Kickers',
         price: '150 ج.م',
+        sizes: { Single: '130 ج.م', Double: '150 ج.م', Triple: '180 ج.م' },
         tag: 'مدخن',
         desc: 'نكهة الشواء المدخنة مع تركي مدخن وجبنة شيدر سايحة وصوص باربيكيو.',
         image: 'images/hero-sandwich.jpeg',
@@ -60,6 +65,7 @@ const MENU_CATEGORIES = [
         name: 'مكسيكان دوريتوس',
         en: 'Mexican Doritos',
         price: '145 ج.م',
+        sizes: { Single: '125 ج.م', Double: '145 ج.م', Triple: '175 ج.م' },
         tag: 'سبايسي',
         desc: 'قرمشة مضاعفة مع قطع الدوريتوس الحارة وصوص الجبنة الشيدر والهالبينو.',
         image: 'images/sandwich-classic.jpeg',
@@ -197,6 +203,13 @@ export function App() {
   const rootRef = useRef(null)
   const [introDone, setIntroDone] = useState(false)
   const [activeTab, setActiveTab] = useState('all')
+  const [selectedSizes, setSelectedSizes] = useState({})
+
+  const getItemPrice = (item) => {
+    if (!item.sizes) return item.price
+    const chosen = selectedSizes[item.name] || 'Single'
+    return item.sizes[chosen] || item.price
+  }
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -635,9 +648,33 @@ export function App() {
                           </p>
                         </div>
                         <span className="shrink-0 rounded-lg bg-white/10 px-3 py-1 text-xs font-black text-white">
-                          {item.price}
+                          {getItemPrice(item)}
                         </span>
                       </div>
+
+                      {item.sizes && (
+                        <div className="mt-3 grid grid-cols-3 gap-1.5 rounded-xl bg-black/40 p-1">
+                          {Object.keys(item.sizes).map((size) => {
+                            const isActive = (selectedSizes[item.name] || 'Single') === size
+                            return (
+                              <button
+                                key={size}
+                                type="button"
+                                onClick={() =>
+                                  setSelectedSizes((prev) => ({ ...prev, [item.name]: size }))
+                                }
+                                className={`cursor-pointer rounded-lg py-1.5 text-[11px] font-black tracking-wide transition ${
+                                  isActive
+                                    ? 'bg-[#F5B82E] text-black shadow'
+                                    : 'text-zinc-400 hover:text-white'
+                                }`}
+                              >
+                                {size}
+                              </button>
+                            )
+                          })}
+                        </div>
+                      )}
 
                       <p className="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
                         {item.desc}
