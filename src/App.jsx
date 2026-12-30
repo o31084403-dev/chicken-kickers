@@ -17,7 +17,7 @@ const MENU_CATEGORIES = [
         price: '165 ج.م',
         tag: 'الأكثر مبيعاً',
         desc: 'صدر دجاج مقرمش عملاق، تركي مدخن، جبنة شيدر، أصابع موتزاريلا، خس، خيار مخلل وصوص كيكرز.',
-        image: '/images/hero-sandwich.jpeg',
+        image: 'images/hero-sandwich.jpeg',
         isWhiteBg: false,
       },
       {
@@ -26,7 +26,7 @@ const MENU_CATEGORIES = [
         price: '155 ج.م',
         tag: 'عشاق الجبنة',
         desc: 'دجاج كرسبي ذهبي مغطى بأصابع الموتزاريلا المقرمشة وتركي مدخن وصوص كريمي غني.',
-        image: '/images/sandwich-special.jpeg',
+        image: 'images/sandwich-special.jpeg',
         isWhiteBg: true,
       },
       {
@@ -35,7 +35,7 @@ const MENU_CATEGORIES = [
         price: '125 ج.م',
         tag: 'كلاسيك',
         desc: 'تتبيلة تشيكن كيكرز الأصلية مع خس فريش، خيار مخلل ومايونيز كريمي في خبز طازج.',
-        image: '/images/sandwich-classic.jpeg',
+        image: 'images/sandwich-classic.jpeg',
         isWhiteBg: true,
       },
       {
@@ -44,7 +44,7 @@ const MENU_CATEGORIES = [
         price: '135 ج.م',
         tag: 'صوص خاص',
         desc: 'قطعة فراخ مقرمشة غرقانة في صوص الهاني مسترد الحلو مع الخس والمخلل.',
-        image: '/images/sandwich-special.jpeg',
+        image: 'images/sandwich-special.jpeg',
         isWhiteBg: true,
       },
       {
@@ -53,7 +53,7 @@ const MENU_CATEGORIES = [
         price: '150 ج.م',
         tag: 'مدخن',
         desc: 'نكهة الشواء المدخنة مع تركي مدخن وجبنة شيدر سايحة وصوص باربيكيو.',
-        image: '/images/hero-sandwich.jpeg',
+        image: 'images/hero-sandwich.jpeg',
         isWhiteBg: false,
       },
       {
@@ -62,7 +62,7 @@ const MENU_CATEGORIES = [
         price: '145 ج.م',
         tag: 'سبايسي',
         desc: 'قرمشة مضاعفة مع قطع الدوريتوس الحارة وصوص الجبنة الشيدر والهالبينو.',
-        image: '/images/sandwich-classic.jpeg',
+        image: 'images/sandwich-classic.jpeg',
         isWhiteBg: true,
       },
     ],
@@ -79,7 +79,7 @@ const MENU_CATEGORIES = [
         price: '115 ج.م',
         tag: 'سبايسي 🔥',
         desc: 'تورتيلا طازجة محشوة ستربس مقرمش حار، شيدر، خيار مخلل وصوص سبايسي نار.',
-        image: '/images/kickers-wrap.jpeg',
+        image: 'images/kickers-wrap.jpeg',
         isWhiteBg: false,
       },
       {
@@ -88,7 +88,7 @@ const MENU_CATEGORIES = [
         price: '110 ج.م',
         tag: 'أوريجينال',
         desc: 'نفس العظمة لكن بدون شطة — ستربس مقرمش مع صوص كريمي وخس طازج وجبنة.',
-        image: '/images/kickers-wrap.jpeg',
+        image: 'images/kickers-wrap.jpeg',
         isWhiteBg: false,
       },
     ],
@@ -105,7 +105,7 @@ const MENU_CATEGORIES = [
         price: '460 ج.م',
         tag: 'مناسب لـ 2-3',
         desc: '8 قطع بروستد مقرمش + بطاطس + كولسلو + خبز + صوصات.',
-        image: '/images/kickers-mix.jpeg',
+        image: 'images/kickers-mix.jpeg',
         isWhiteBg: false,
       },
       {
@@ -114,7 +114,7 @@ const MENU_CATEGORIES = [
         price: '600 ج.م',
         tag: 'لمة الصحاب',
         desc: '12 قطعة بروستد بالتتبيلة السرية + بطاطس + كولسلو + خبز.',
-        image: '/images/family-box.jpg',
+        image: 'images/family-box.jpg',
         isWhiteBg: false,
       },
       {
@@ -123,7 +123,7 @@ const MENU_CATEGORIES = [
         price: '710 ج.م',
         tag: 'الأوفر 🔥',
         desc: '16 قطعة ميكس بين البروستد والستربس مع كل الإضافات والصوصات.',
-        image: '/images/kickers-mix.jpeg',
+        image: 'images/kickers-mix.jpeg',
         isWhiteBg: false,
       },
       {
@@ -132,7 +132,7 @@ const MENU_CATEGORIES = [
         price: '940 ج.م',
         tag: 'البوكس العملاق',
         desc: 'أكبر بوكس في تشيكن كيكرز للماتشات والعزومات الكبيرة.',
-        image: '/images/family-box.jpg',
+        image: 'images/family-box.jpg',
         isWhiteBg: false,
       },
       {
@@ -141,7 +141,7 @@ const MENU_CATEGORIES = [
         price: '550 ج.م',
         tag: 'ستربس مقرمش',
         desc: '12 قطعة ستربس طازجة مقرمشة مع بطاطس وصوصات غمس.',
-        image: '/images/family-box.jpg',
+        image: 'images/family-box.jpg',
         isWhiteBg: false,
       },
     ],
@@ -158,7 +158,7 @@ const MENU_CATEGORIES = [
         price: '75 ج.م',
         tag: 'حار 🔥',
         desc: 'بطاطس مقرمشة مغطاة بصوص حار وتوابل تشيكن كيكرز.',
-        image: '/images/fire-fries.jpg',
+        image: 'images/fire-fries.jpg',
         isWhiteBg: false,
       },
       {
@@ -167,7 +167,7 @@ const MENU_CATEGORIES = [
         price: '70 ج.م',
         tag: 'رانش',
         desc: 'بطاطس ذهبية مع صوص رانش كريمي غني.',
-        image: '/images/ranchi-fries.jpg',
+        image: 'images/ranchi-fries.jpg',
         isWhiteBg: false,
       },
       {
@@ -176,7 +176,7 @@ const MENU_CATEGORIES = [
         price: '70 ج.م',
         tag: 'مقرمش',
         desc: 'بطاطس مقرمشة بالتتبيلة الكلاسيكية.',
-        image: '/images/fire-fries.jpg',
+        image: 'images/fire-fries.jpg',
         isWhiteBg: false,
       },
     ],
@@ -398,7 +398,7 @@ export function App() {
           <div className="intro-content absolute inset-0 flex flex-col items-center justify-center">
             <div className="intro-ring pointer-events-none absolute h-48 w-48 rounded-full border-[10px] border-[#F5B82E]" />
             <img
-              src="/images/logo.jpeg"
+              src="images/logo.jpeg"
               alt="Chicken Kickers"
               className="intro-logo relative h-36 w-36 rounded-full border-4 border-[#F5B82E] bg-white object-contain p-2 shadow-2xl shadow-black/70 sm:h-44 sm:w-44"
             />
@@ -425,7 +425,7 @@ export function App() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
           <a href="#home" className="flex items-center gap-3">
             <img
-              src="/images/logo.jpeg"
+              src="images/logo.jpeg"
               alt="Chicken Kickers"
               className="h-11 w-11 rounded-full border-2 border-[#D61F26] bg-white object-contain p-0.5"
             />
@@ -507,7 +507,7 @@ export function App() {
             {/* Left Poster: Kickers Wrap */}
             <div className="poster-card poster-float-1 col-span-5 -ml-4 z-10 overflow-hidden rounded-3xl border-2 border-[#F5B82E]/70 bg-black shadow-2xl shadow-black">
               <img
-                src="/images/kickers-wrap.jpeg"
+                src="images/kickers-wrap.jpeg"
                 alt="Kickers Wrap"
                 className="h-64 w-full object-cover sm:h-80"
               />
@@ -516,7 +516,7 @@ export function App() {
             {/* Center Hero Poster: Signature Sandwich */}
             <div className="poster-card poster-float-3 col-span-7 z-20 overflow-hidden rounded-3xl border-4 border-[#D61F26] bg-black shadow-[0_25px_70px_rgba(214,31,38,0.45)]">
               <img
-                src="/images/hero-sandwich.jpeg"
+                src="images/hero-sandwich.jpeg"
                 alt="Chicken Kickers Signature"
                 className="h-80 w-full object-cover sm:h-[420px]"
               />
@@ -525,7 +525,7 @@ export function App() {
             {/* Floating Mini Poster: Kickers Mix */}
             <div className="poster-card poster-float-2 absolute -bottom-4 left-6 z-30 w-40 overflow-hidden rounded-2xl border-2 border-white/80 bg-[#D61F26] shadow-2xl sm:w-48">
               <img
-                src="/images/kickers-mix.jpeg"
+                src="images/kickers-mix.jpeg"
                 alt="Kickers Mix"
                 className="h-28 w-full object-cover sm:h-32"
               />
@@ -666,7 +666,7 @@ export function App() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 text-center sm:px-6 md:flex-row md:text-right lg:px-8">
           <div className="flex items-center gap-4">
             <img
-              src="/images/logo.jpeg"
+              src="images/logo.jpeg"
               alt="Chicken Kickers"
               className="h-16 w-16 rounded-full border-2 border-[#D61F26] bg-white object-contain p-1"
             />
